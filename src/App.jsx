@@ -154,7 +154,15 @@ function App() {
 
     try {
       const response = await fetch(`${endpointUrl}?${params.toString()}`)
-      const json = await response.json()
+      const raw = await response.text()
+      let json
+
+      try {
+        json = JSON.parse(raw)
+      } catch {
+        const preview = raw.slice(0, 160).replace(/\s+/g, ' ')
+        throw new Error(`Weatherstack returned non-JSON response: ${preview}`)
+      }
 
       if (json?.error) {
         throw new Error(`${json.error.code}: ${json.error.info}`)

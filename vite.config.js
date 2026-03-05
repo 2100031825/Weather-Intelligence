@@ -7,7 +7,7 @@ export default defineConfig({
   server: {
     proxy: {
       '/weatherstack': {
-        target: 'https://api.weatherstack.com',
+        target: 'http://api.weatherstack.com',
         changeOrigin: true,
         rewrite: (path) => path.replace(/^\/weatherstack/, ''),
       },
