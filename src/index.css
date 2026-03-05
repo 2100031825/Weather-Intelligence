@@ -1,0 +1,32 @@
+:root {
+  font-family: 'Manrope', 'Segoe UI', Tahoma, sans-serif;
+  line-height: 1.45;
+  font-weight: 400;
+  color: #e7eff4;
+  background: #0d1721;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 12% 18%, rgb(195 103 73 / 34%), transparent 30%),
+    radial-gradient(circle at 86% 14%, rgb(71 121 126 / 42%), transparent 35%),
+    radial-gradient(circle at 76% 87%, rgb(28 65 107 / 45%), transparent 42%),
+    linear-gradient(165deg, #0c141e, #101f2e 40%, #14182a 92%);
+}
+
+#root {
+  width: 100%;
+}
